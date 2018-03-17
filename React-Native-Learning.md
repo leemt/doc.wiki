@@ -33,4 +33,23 @@ npm start
 
 I had to disable my vmware network adaptor because it was trying to host the app on the vmware ip address range
 
+###Install UI component - https://docs.nativebase.io/docs/GetStarted.html
+
+npm install native-base --save
+
+node node_modules/native-base/ejectTheme.js
+
+npm install @expo/vector-icons --save
+
+### getting a template module for tab based navigation - https://github.com/pratikm23/Expo-NativeBase-Tab-Boilerplate
+
+download and replace js files
+
+had to move all the js in the component folder and change the path in App.js, FirstTab.js, secondTab.js and about.js to the styles.js for it to work
+
+### install https://github.com/expo/ex-navigation to get things to work
+
+npm i @expo/ex-navigation babel-preset-react-native-stage-0 --save 
+
+
 
