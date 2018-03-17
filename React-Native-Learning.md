@@ -51,5 +51,12 @@ had to move all the js in the component folder and change the path in App.js, Fi
 
 npm i @expo/ex-navigation babel-preset-react-native-stage-0 --save 
 
+### improving productivity 
+
+install vs code with react native extension
+
+npm install flow-bin -g
+
+npm install -g eslint
 
 
