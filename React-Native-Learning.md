@@ -59,4 +59,33 @@ npm install flow-bin -g
 
 npm install -g eslint
 
+### navigation, some reading
+
+https://medium.com/handlebar-labs/navigating-navigation-in-react-native-26c7e4690f94
+https://medium.com/@ericvicenti/playing-with-react-navigation-and-airbnbs-native-navigation-4e49fc765489
+https://stackoverflow.com/questions/44147766/react-navigation-vs-react-native-navigation
+https://medium.com/react-native-training/explanation-of-react-native-navigation-wix-with-redux-deabcee8edfc
+
+Seems a lot of opinion that react-native-navigation is the way to go but my choice might be complicated by the fact I am currently using Expo.
+
+###React-Navigation readings
+https://reactnavigation.org/
+https://hackernoon.com/migrate-from-exnavigation-to-react-navigation-1af661ec5082
+https://m.oursky.com/how-we-restructured-our-app-with-react-navigation-98a89e219c26
+https://facebook.github.io/react-native/docs/navigation.html
+
+###Research on react + firebase
+https://santbob.com/react-native-firebase-authentication-d335071a96ae
+https://medium.com/@mosesesan/how-to-build-a-react-native-app-using-firebase-part-1-1210fa206714
+
+###The big question, native app or PWA (progressive web app)
+Core of react-native using CRNA = expo, redux, react-navigation, react-native-elements and myabe ant-design-mobile
+
+
+###pwa example, frameworks
+https://pusher.com/tutorials/pwa-react/
+https://github.com/Atyantik/react-pwa
+https://github.com/codebusking/react-pwa-guide-app
+
+
 
