@@ -82,10 +82,10 @@ https://medium.com/@mosesesan/how-to-build-a-react-native-app-using-firebase-par
 Core of react-native using CRNA = expo, redux, react-navigation, react-native-elements and myabe ant-design-mobile
 
 
-###pwa example, frameworks
+###pwa example, templates
 https://pusher.com/tutorials/pwa-react/
 https://github.com/Atyantik/react-pwa
 https://github.com/codebusking/react-pwa-guide-app
-
+https://github.com/TarikHuber/react-most-wanted
 
 
